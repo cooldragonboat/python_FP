@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" font-family="'Noto Sans TC','Microsoft JhengHei','WenQuanYi Zen Hei',sans-serif">
+<rect width="1500" height="980" fill="#FFFFFF"/>
+<path d="M870.0,490.0 C970.0,490.0 930.0,145.0 1007.0,145.0" stroke="#E07A5F" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1007.0" y="123.0" width="146.0" height="44" rx="22" fill="#E07A5F"/>
+<text x="1080.0" y="153.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">使用者困擾</text>
+<path d="M1153.0,145.0 C1188.0,145.0 1188.0,100.0 1223.0,100.0" stroke="#E07A5F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="104.0" x2="1350.0" y2="104.0" stroke="#E07A5F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="97.0" font-size="17" fill="#333" text-anchor="start">壓力爆了才發現</text>
+<path d="M1153.0,145.0 C1188.0,145.0 1188.0,130.0 1223.0,130.0" stroke="#E07A5F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="134.0" x2="1350.0" y2="134.0" stroke="#E07A5F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="127.0" font-size="17" fill="#333" text-anchor="start">睡不好、作息亂</text>
+<path d="M1153.0,145.0 C1188.0,145.0 1188.0,160.0 1223.0,160.0" stroke="#E07A5F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="164.0" x2="1367.0" y2="164.0" stroke="#E07A5F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="157.0" font-size="17" fill="#333" text-anchor="start">線索散在聊天紀錄</text>
+<path d="M1153.0,145.0 C1188.0,145.0 1188.0,190.0 1223.0,190.0" stroke="#E07A5F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="194.0" x2="1367.0" y2="194.0" stroke="#E07A5F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="187.0" font-size="17" fill="#333" text-anchor="start">說不出從哪天開始</text>
+<path d="M870.0,490.0 C970.0,490.0 930.0,375.0 1018.0,375.0" stroke="#3D85C6" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1018.0" y="353.0" width="124.0" height="44" rx="22" fill="#3D85C6"/>
+<text x="1080.0" y="383.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">核心功能</text>
+<path d="M1142.0,375.0 C1177.0,375.0 1177.0,330.0 1212.0,330.0" stroke="#3D85C6" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1212.0" y1="334.0" x2="1373.0" y2="334.0" stroke="#3D85C6" stroke-width="2" opacity="0.8"/>
+<text x="1216.0" y="327.0" font-size="17" fill="#333" text-anchor="start">一分鐘完成每日紀錄</text>
+<path d="M1142.0,375.0 C1177.0,375.0 1177.0,360.0 1212.0,360.0" stroke="#3D85C6" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1212.0" y1="364.0" x2="1385.75" y2="364.0" stroke="#3D85C6" stroke-width="2" opacity="0.8"/>
+<text x="1216.0" y="357.0" font-size="17" fill="#333" text-anchor="start">心情與壓力 1～10 分</text>
+<path d="M1142.0,375.0 C1177.0,375.0 1177.0,390.0 1212.0,390.0" stroke="#3D85C6" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1212.0" y1="394.0" x2="1373.0" y2="394.0" stroke="#3D85C6" stroke-width="2" opacity="0.8"/>
+<text x="1216.0" y="387.0" font-size="17" fill="#333" text-anchor="start">歷史紀錄篩選與分頁</text>
+<path d="M1142.0,375.0 C1177.0,375.0 1177.0,420.0 1212.0,420.0" stroke="#3D85C6" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1212.0" y1="424.0" x2="1356.0" y2="424.0" stroke="#3D85C6" stroke-width="2" opacity="0.8"/>
+<text x="1216.0" y="417.0" font-size="17" fill="#333" text-anchor="start">編輯、刪除、補記</text>
+<path d="M870.0,490.0 C970.0,490.0 930.0,605.0 1007.0,605.0" stroke="#6AA84F" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1007.0" y="583.0" width="146.0" height="44" rx="22" fill="#6AA84F"/>
+<text x="1080.0" y="613.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">視覺化分析</text>
+<path d="M1153.0,605.0 C1188.0,605.0 1188.0,560.0 1223.0,560.0" stroke="#6AA84F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="564.0" x2="1390.8" y2="564.0" stroke="#6AA84F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="557.0" font-size="17" fill="#333" text-anchor="start">趨勢圖（Chart.js）</text>
+<path d="M1153.0,605.0 C1188.0,605.0 1188.0,590.0 1223.0,590.0" stroke="#6AA84F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="594.0" x2="1299.0" y2="594.0" stroke="#6AA84F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="587.0" font-size="17" fill="#333" text-anchor="start">心情日曆</text>
+<path d="M1153.0,605.0 C1188.0,605.0 1188.0,620.0 1223.0,620.0" stroke="#6AA84F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="624.0" x2="1333.0" y2="624.0" stroke="#6AA84F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="617.0" font-size="17" fill="#333" text-anchor="start">連續記錄天數</text>
+<path d="M1153.0,605.0 C1188.0,605.0 1188.0,650.0 1223.0,650.0" stroke="#6AA84F" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="654.0" x2="1401.0" y2="654.0" stroke="#6AA84F" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="647.0" font-size="17" fill="#333" text-anchor="start">睡眠、運動與心情比較</text>
+<path d="M870.0,490.0 C970.0,490.0 930.0,835.0 1007.0,835.0" stroke="#8E7CC3" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="1007.0" y="813.0" width="146.0" height="44" rx="22" fill="#8E7CC3"/>
+<text x="1080.0" y="843.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">說明小幫手</text>
+<path d="M1153.0,835.0 C1188.0,835.0 1188.0,790.0 1223.0,790.0" stroke="#8E7CC3" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="794.0" x2="1379.75" y2="794.0" stroke="#8E7CC3" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="787.0" font-size="17" fill="#333" text-anchor="start">BM25 檢索說明文件</text>
+<path d="M1153.0,835.0 C1188.0,835.0 1188.0,820.0 1223.0,820.0" stroke="#8E7CC3" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="824.0" x2="1395.9" y2="824.0" stroke="#8E7CC3" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="817.0" font-size="17" fill="#333" text-anchor="start">本機 Ollama gemma4</text>
+<path d="M1153.0,835.0 C1188.0,835.0 1188.0,850.0 1223.0,850.0" stroke="#8E7CC3" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="854.0" x2="1350.0" y2="854.0" stroke="#8E7CC3" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="847.0" font-size="17" fill="#333" text-anchor="start">找不到就誠實說</text>
+<path d="M1153.0,835.0 C1188.0,835.0 1188.0,880.0 1223.0,880.0" stroke="#8E7CC3" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="1223.0" y1="884.0" x2="1367.0" y2="884.0" stroke="#8E7CC3" stroke-width="2" opacity="0.8"/>
+<text x="1227.0" y="877.0" font-size="17" fill="#333" text-anchor="start">危機時附求助專線</text>
+<path d="M630.0,490.0 C530.0,490.0 570.0,145.0 482.0,145.0" stroke="#45818E" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="358.0" y="123.0" width="124.0" height="44" rx="22" fill="#45818E"/>
+<text x="420.0" y="153.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">技術選擇</text>
+<path d="M358.0,145.0 C323.0,145.0 323.0,100.0 288.0,100.0" stroke="#45818E" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="104.0" x2="214.54999999999998" y2="104.0" stroke="#45818E" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="97.0" font-size="17" fill="#333" text-anchor="end">Flask 3</text>
+<path d="M358.0,145.0 C323.0,145.0 323.0,130.0 288.0,130.0" stroke="#45818E" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="134.0" x2="102.34999999999997" y2="134.0" stroke="#45818E" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="127.0" font-size="17" fill="#333" text-anchor="end">SQLite + SQLAlchemy</text>
+<path d="M358.0,145.0 C323.0,145.0 323.0,160.0 288.0,160.0" stroke="#45818E" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="164.0" x2="133.79999999999998" y2="164.0" stroke="#45818E" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="157.0" font-size="17" fill="#333" text-anchor="end">Flask-Login 帳號</text>
+<path d="M358.0,145.0 C323.0,145.0 323.0,190.0 288.0,190.0" stroke="#45818E" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="194.0" x2="107.44999999999999" y2="194.0" stroke="#45818E" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="187.0" font-size="17" fill="#333" text-anchor="end">Jinja2 + CSS 響應式</text>
+<path d="M630.0,490.0 C530.0,490.0 570.0,375.0 493.0,375.0" stroke="#C27BA0" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="347.0" y="353.0" width="146.0" height="44" rx="22" fill="#C27BA0"/>
+<text x="420.0" y="383.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">隱私與安全</text>
+<path d="M347.0,375.0 C312.0,375.0 312.0,330.0 277.0,330.0" stroke="#C27BA0" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="334.0" x2="126.19999999999999" y2="334.0" stroke="#C27BA0" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="327.0" font-size="17" fill="#333" text-anchor="end">密碼 scrypt 雜湊</text>
+<path d="M347.0,375.0 C312.0,375.0 312.0,360.0 277.0,360.0" stroke="#C27BA0" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="364.0" x2="116.0" y2="364.0" stroke="#C27BA0" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="357.0" font-size="17" fill="#333" text-anchor="end">只看得到自己的資料</text>
+<path d="M347.0,375.0 C312.0,375.0 312.0,390.0 277.0,390.0" stroke="#C27BA0" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="394.0" x2="154.25" y2="394.0" stroke="#C27BA0" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="387.0" font-size="17" fill="#333" text-anchor="end">CSRF 表單防護</text>
+<path d="M347.0,375.0 C312.0,375.0 312.0,420.0 277.0,420.0" stroke="#C27BA0" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="424.0" x2="133.0" y2="424.0" stroke="#C27BA0" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="417.0" font-size="17" fill="#333" text-anchor="end">管理頁不顯示心情</text>
+<path d="M630.0,490.0 C530.0,490.0 570.0,605.0 493.0,605.0" stroke="#B45F06" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="347.0" y="583.0" width="146.0" height="44" rx="22" fill="#B45F06"/>
+<text x="420.0" y="613.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">測試與驗證</text>
+<path d="M347.0,605.0 C312.0,605.0 312.0,560.0 277.0,560.0" stroke="#B45F06" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="564.0" x2="155.95" y2="564.0" stroke="#B45F06" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="557.0" font-size="17" fill="#333" text-anchor="end">18 組驗收實例</text>
+<path d="M347.0,605.0 C312.0,605.0 312.0,590.0 277.0,590.0" stroke="#B45F06" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="594.0" x2="138.95" y2="594.0" stroke="#B45F06" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="587.0" font-size="17" fill="#333" text-anchor="end">57 項自動化測試</text>
+<path d="M347.0,605.0 C312.0,605.0 312.0,620.0 277.0,620.0" stroke="#B45F06" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="624.0" x2="138.95" y2="624.0" stroke="#B45F06" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="617.0" font-size="17" fill="#333" text-anchor="end">33 項瀏覽器測試</text>
+<path d="M347.0,605.0 C312.0,605.0 312.0,650.0 277.0,650.0" stroke="#B45F06" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="277.0" y1="654.0" x2="150.0" y2="654.0" stroke="#B45F06" stroke-width="2" opacity="0.8"/>
+<text x="273.0" y="647.0" font-size="17" fill="#333" text-anchor="end">手機版排版檢查</text>
+<path d="M630.0,490.0 C530.0,490.0 570.0,835.0 482.0,835.0" stroke="#7F8C8D" stroke-width="5" fill="none" stroke-linecap="round"/>
+<rect x="358.0" y="813.0" width="124.0" height="44" rx="22" fill="#7F8C8D"/>
+<text x="420.0" y="843.0" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">未來延伸</text>
+<path d="M358.0,835.0 C323.0,835.0 323.0,790.0 288.0,790.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="794.0" x2="178.0" y2="794.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="787.0" font-size="17" fill="#333" text-anchor="end">每日記錄提醒</text>
+<path d="M358.0,835.0 C323.0,835.0 323.0,820.0 288.0,820.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="824.0" x2="208.6" y2="824.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="817.0" font-size="17" fill="#333" text-anchor="end">匯出 CSV</text>
+<path d="M358.0,835.0 C323.0,835.0 323.0,850.0 288.0,850.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="854.0" x2="88.74999999999997" y2="854.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="847.0" font-size="17" fill="#333" text-anchor="end">部署到 PythonAnywhere</text>
+<path d="M358.0,835.0 C323.0,835.0 323.0,880.0 288.0,880.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
+<line x1="288.0" y1="884.0" x2="212.0" y2="884.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="877.0" font-size="17" fill="#333" text-anchor="end">深色模式</text>
+<rect x="625.0" y="442.0" width="250" height="96" rx="20" fill="#2F3E5C"/>
+<text x="750.0" y="484.0" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">MoodTrack</text>
+<text x="750.0" y="518.0" font-size="19" fill="#DCE3F0" text-anchor="middle">情緒與壓力紀錄平台</text>
+</svg>
