@@ -115,8 +115,8 @@
 <line x1="288.0" y1="824.0" x2="208.6" y2="824.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
 <text x="284.0" y="817.0" font-size="17" fill="#333" text-anchor="end">匯出 CSV</text>
 <path d="M358.0,835.0 C323.0,835.0 323.0,850.0 288.0,850.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
-<line x1="288.0" y1="854.0" x2="88.74999999999997" y2="854.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
-<text x="284.0" y="847.0" font-size="17" fill="#333" text-anchor="end">部署到 PythonAnywhere</text>
+<line x1="288.0" y1="854.0" x2="149.95" y2="854.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
+<text x="284.0" y="847.0" font-size="17" fill="#333" text-anchor="end">AI 連線狀態檢查</text>
 <path d="M358.0,835.0 C323.0,835.0 323.0,880.0 288.0,880.0" stroke="#7F8C8D" stroke-width="2" fill="none" opacity="0.8"/>
 <line x1="288.0" y1="884.0" x2="212.0" y2="884.0" stroke="#7F8C8D" stroke-width="2" opacity="0.8"/>
 <text x="284.0" y="877.0" font-size="17" fill="#333" text-anchor="end">深色模式</text>
